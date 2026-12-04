@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLink | The Donor Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">
+        <span class="logo-icon">♥</span>
+        <span>LIFE<span class="gold">LINK</span>
+            <small>THE DONOR NETWORK</small>
+        </span>
+    </a>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#dashboard">DASHBOARD</a>
+        <a href="#register">REGISTER</a>
+        <a href="#database">DATABASE</a>
+    </nav>
+
+    <div class="online">
+        <span></span> SYSTEM ONLINE
+    </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="eyebrow">THE BLOOD DONOR NETWORK</p>
+
+        <h1>
+            POWER TO <span>SAVE.</span><br>
+            HONOUR TO <span>GIVE.</span>
+        </h1>
+
+        <p class="hero-description">
+            Every donor has a story. Every donation carries hope.
+            Join the network that connects people and saves lives.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#register" class="primary-btn">BECOME A DONOR →</a>
+            <a href="#about" class="secondary-btn">EXPLORE NETWORK</a>
+        </div>
+
+        <p class="hero-note">● DONOR NETWORK ACTIVE</p>
+    </div>
+
+    <div class="hero-heart">
+
+        <svg class="anatomical-heart" viewBox="0 0 420 500"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <defs>
+                <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fff0e0" stop-opacity=".9"/>
+                    <stop offset="25%" stop-color="#e84b55" stop-opacity=".65"/>
+                    <stop offset="60%" stop-color="#6d071b" stop-opacity=".9"/>
+                    <stop offset="100%" stop-color="#160309" stop-opacity=".95"/>
+                </linearGradient>
+
+                <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#ffffff"/>
+                    <stop offset="100%" stop-color="#d99b4b" stop-opacity=".1"/>
+                </linearGradient>
+
+                <filter id="glow">
+                    <feGaussianBlur stdDeviation="7" result="blur"/>
+                    <feMerge>
+                        <feMergeNode in="blur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+            </defs>
+
+            <!-- Main heart vessels -->
+            <g fill="none" stroke="url(#glass)" stroke-width="25"
+               stroke-linecap="round">
+                <path d="M185 155 C160 100 155 55 180 25 C205 0 240 30 230 85"/>
+                <path d="M225 115 C225 55 270 30 292 55 C315 80 285 120 275 150"/>
+                <path d="M260 135 C290 90 335 95 345 120 C355 150 320 170 300 185"/>
+                <path d="M155 145 C115 110 85 125 90 155 C95 180 130 185 155 190"/>
+            </g>
+
+            <!-- Main heart body -->
+            <path
+                d="M210 145
+                C165 105 95 135 85 205
+                C65 300 145 395 215 465
+                C275 410 365 315 350 215
+                C340 135 265 105 210 145Z"
+                fill="url(#glass)"
+                stroke="#ffb1a0"
+                stroke-width="5"
+                filter="url(#glow)"
+            />
+
+            <!-- Inner chambers -->
+            <path d="M210 160 C160 190 155 270 180 320
+                     C195 350 210 390 215 440"
+                  fill="none" stroke="#ffb0a2" stroke-width="5"
+                  opacity=".65"/>
+
+            <path d="M220 170 C270 205 295 270 270 335
+                     C255 375 235 405 215 440"
+                  fill="none" stroke="#ffb0a2" stroke-width="5"
+                  opacity=".55"/>
+
+            <!-- Vein details -->
+            <g fill="none" stroke="#ffd5b5" stroke-width="4"
+               stroke-linecap="round" opacity=".8">
+                <path d="M180 205 C145 230 140 275 160 300"/>
+                <path d="M175 240 C130 255 120 290 125 315"/>
+                <path d="M255 210 C295 235 310 275 290 310"/>
+                <path d="M250 270 C285 300 280 335 260 355"/>
+                <path d="M210 190 C195 230 205 265 215 290"/>
+                <path d="M215 290 C190 330 190 370 215 405"/>
+            </g>
+
+            <!-- Glass reflections -->
+            <path d="M110 205 C115 160 160 145 190 165"
+                  fill="none" stroke="url(#shine)" stroke-width="8"
+                  stroke-linecap="round"/>
+
+            <path d="M300 200 C325 240 305 285 285 305"
+                  fill="none" stroke="#ffffff" stroke-width="5"
+                  opacity=".4"/>
+
+            <ellipse cx="170" cy="190" rx="12" ry="25"
+                     fill="#ffffff" opacity=".2"/>
+
+        </svg>
+
+        <div class="heart-orbit orbit-one"></div>
+        <div class="heart-orbit orbit-two"></div>
+        <div class="heart-glow"></div>
+    </div>
+
+</section>
+
+<section class="about section reveal" id="about">
+    <p class="eyebrow">OUR MISSION</p>
+    <h2>EVERY DROP HAS A <span>PURPOSE.</span></h2>
+
+    <p>
+        LifeLink is a student-developed blood donor registry platform
+        designed to organize donor information and make it easier to
+        find registered donors by blood group and availability.
+    </p>
+</section>
+
+<section class="dashboard section reveal" id="dashboard">
+
+    <div class="dashboard-heading">
+        <p class="eyebrow">NETWORK OVERVIEW</p>
+        <h2>THE <span>DASHBOARD</span></h2>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <div class="stat-icon">♟</div>
+            <div>
+                <p>TOTAL DONORS</p>
+                <h3 id="totalDonors">0</h3>
+                <small>REGISTERED MEMBERS</small>
+            </div>
+        </div>
+
+        <div class="stat-card available-card">
+            <div class="stat-icon">♥</div>
+            <div>
+                <p>AVAILABLE</p>
+                <h3 id="availableDonors">0</h3>
+                <small>MARKED AVAILABLE</small>
+            </div>
+        </div>
+
+        <div class="stat-card unavailable-card">
+            <div class="stat-icon">✕</div>
+            <div>
+                <p>UNAVAILABLE</p>
+                <h3 id="unavailableDonors">0</h3>
+                <small>MARKED UNAVAILABLE</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="main-content section reveal">
+
+    <div class="register-panel panel" id="register">
+
+        <p class="eyebrow">JOIN THE NETWORK</p>
+        <h2>DONOR <span>REGISTRATION</span></h2>
+
+        <p class="panel-description">
+            Become a part of LifeLink. Register as a donor today.
+        </p>
+
+        <form id="donorForm">
+
+            <label for="name">FULL NAME</label>
+            <input type="text" id="name"
+                   placeholder="Enter donor name" required
+                   maxlength="60">
+
+            <label for="bloodGroup">BLOOD GROUP</label>
+            <select id="bloodGroup" required>
+                <option value="">Select blood group</option>
+                <option value="A+">A+</option>
+                <option value="B+">B+</option>
+                <option value="O+">O+</option>
+                <option value="AB+">AB+</option>
+                <option value="O-">O-</option>
+            </select>
+
+            <label for="age">AGE</label>
+            <input type="number" id="age"
+                   placeholder="Enter age" min="18" max="120"
+                   required>
+
+            <label for="availability">AVAILABILITY STATUS</label>
+            <select id="availability" required>
+                <option value="">Select status</option>
+                <option value="1">Available</option>
+                <option value="0">Unavailable</option>
+            </select>
+
+            <button type="submit" class="submit-btn">
+                REGISTER DONOR
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+    </div>
+
+    <div class="database-panel panel" id="database">
+
+        <p class="eyebrow">MEMBER RECORDS</p>
+        <h2>DONOR <span>DATABASE</span></h2>
+
+        <div class="filters">
+            <input type="search" id="searchName"
+                   placeholder="Search by donor name...">
+
+            <select id="searchGroup">
+                <option value="">All blood groups</option>
+                <option value="A+">A+</option>
+                <option value="B+">B+</option>
+                <option value="O+">O+</option>
+                <option value="AB+">AB+</option>
+                <option value="O-">O-</option>
+            </select>
+
+            <select id="searchAvailability">
+                <option value="">All statuses</option>
+                <option value="1">Available</option>
+                <option value="0">Unavailable</option>
+            </select>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>DONOR NAME</th>
+                        <th>BLOOD GROUP</th>
+                        <th>AGE</th>
+                        <th>STATUS</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+
+                <tbody id="donorTable">
+                </tbody>
+            </table>
+        </div>
+
+        <p class="record-count" id="recordCount">0 records found</p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-logo">LIFE<span>LINK</span></div>
+    <p>EVERY DROP HAS A PURPOSE.</p>
+    <small>© 2026 LIFELINK | STUDENT ACADEMIC PROJECT</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
