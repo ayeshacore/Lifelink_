@@ -1,4 +1,3 @@
-
 const donorForm = document.getElementById("donorForm");
 const donorTable = document.getElementById("donorTable");
 const formMessage = document.getElementById("formMessage");
@@ -41,6 +40,37 @@ function updateDashboard() {
     totalDonors.textContent = total;
     availableDonors.textContent = available;
     unavailableDonors.textContent = unavailable;
+
+    updateBloodStock();
+}
+
+// UPDATE BLOOD STOCK
+
+function updateBloodStock() {
+
+    const bloodGroups = {
+        "A+": "stock-A-plus",
+        "B+": "stock-B-plus",
+        "O+": "stock-O-plus",
+        "AB+": "stock-AB-plus",
+        "O-": "stock-O-minus"
+    };
+
+    Object.keys(bloodGroups).forEach(function(group) {
+
+        const count = donors.filter(function(donor) {
+            return donor.bloodGroup === group &&
+                   donor.availability === "1";
+        }).length;
+
+        const stockElement = document.getElementById(
+            bloodGroups[group]
+        );
+
+        if (stockElement) {
+            stockElement.textContent = count;
+        }
+    });
 }
 
 // DISPLAY DONORS
@@ -55,6 +85,7 @@ function displayDonors() {
     const filteredDonors = donors.filter(function(donor) {
         const matchesName = donor.name.toLowerCase().includes(nameFilter);
         const matchesGroup = !groupFilter || donor.bloodGroup === groupFilter;
+
         const matchesAvailability =
             availabilityFilter === "" ||
             donor.availability === availabilityFilter;

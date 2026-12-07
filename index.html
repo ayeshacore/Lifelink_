@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,6 +22,7 @@
         <a href="#home">HOME</a>
         <a href="#about">ABOUT</a>
         <a href="#dashboard">DASHBOARD</a>
+        <a href="#blood-stock">BLOOD STOCK</a>
         <a href="#register">REGISTER</a>
         <a href="#database">DATABASE</a>
     </nav>
@@ -35,7 +35,6 @@
 <main>
 
 <section class="hero" id="home">
-
     <div class="hero-content">
         <p class="eyebrow">THE BLOOD DONOR NETWORK</p>
 
@@ -58,7 +57,6 @@
     </div>
 
     <div class="hero-heart">
-
         <svg class="anatomical-heart" viewBox="0 0 420 500"
              xmlns="http://www.w3.org/2000/svg">
 
@@ -84,7 +82,6 @@
                 </filter>
             </defs>
 
-            <!-- Main heart vessels -->
             <g fill="none" stroke="url(#glass)" stroke-width="25"
                stroke-linecap="round">
                 <path d="M185 155 C160 100 155 55 180 25 C205 0 240 30 230 85"/>
@@ -93,7 +90,6 @@
                 <path d="M155 145 C115 110 85 125 90 155 C95 180 130 185 155 190"/>
             </g>
 
-            <!-- Main heart body -->
             <path
                 d="M210 145
                 C165 105 95 135 85 205
@@ -106,7 +102,6 @@
                 filter="url(#glow)"
             />
 
-            <!-- Inner chambers -->
             <path d="M210 160 C160 190 155 270 180 320
                      C195 350 210 390 215 440"
                   fill="none" stroke="#ffb0a2" stroke-width="5"
@@ -117,7 +112,6 @@
                   fill="none" stroke="#ffb0a2" stroke-width="5"
                   opacity=".55"/>
 
-            <!-- Vein details -->
             <g fill="none" stroke="#ffd5b5" stroke-width="4"
                stroke-linecap="round" opacity=".8">
                 <path d="M180 205 C145 230 140 275 160 300"/>
@@ -128,7 +122,6 @@
                 <path d="M215 290 C190 330 190 370 215 405"/>
             </g>
 
-            <!-- Glass reflections -->
             <path d="M110 205 C115 160 160 145 190 165"
                   fill="none" stroke="url(#shine)" stroke-width="8"
                   stroke-linecap="round"/>
@@ -139,14 +132,12 @@
 
             <ellipse cx="170" cy="190" rx="12" ry="25"
                      fill="#ffffff" opacity=".2"/>
-
         </svg>
 
         <div class="heart-orbit orbit-one"></div>
         <div class="heart-orbit orbit-two"></div>
         <div class="heart-glow"></div>
     </div>
-
 </section>
 
 <section class="about section reveal" id="about">
@@ -197,6 +188,59 @@
         </div>
 
     </div>
+</section>
+
+<!-- BLOOD STOCK SECTION -->
+
+<section class="blood-stock section reveal" id="blood-stock">
+
+    <div class="dashboard-heading">
+        <p class="eyebrow">LIVE NETWORK RECORDS</p>
+        <h2>BLOOD <span>STOCK</span></h2>
+        <p class="stock-description">
+            View the number of registered available donors in each blood group.
+        </p>
+    </div>
+
+    <div class="stock-grid">
+
+        <div class="stock-card">
+            <span class="stock-drop">♥</span>
+            <h3>A+</h3>
+            <p>AVAILABLE DONORS</p>
+            <strong id="stock-A-plus">0</strong>
+        </div>
+
+        <div class="stock-card">
+            <span class="stock-drop">♥</span>
+            <h3>B+</h3>
+            <p>AVAILABLE DONORS</p>
+            <strong id="stock-B-plus">0</strong>
+        </div>
+
+        <div class="stock-card">
+            <span class="stock-drop">♥</span>
+            <h3>O+</h3>
+            <p>AVAILABLE DONORS</p>
+            <strong id="stock-O-plus">0</strong>
+        </div>
+
+        <div class="stock-card">
+            <span class="stock-drop">♥</span>
+            <h3>AB+</h3>
+            <p>AVAILABLE DONORS</p>
+            <strong id="stock-AB-plus">0</strong>
+        </div>
+
+        <div class="stock-card">
+            <span class="stock-drop">♥</span>
+            <h3>O-</h3>
+            <p>AVAILABLE DONORS</p>
+            <strong id="stock-O-minus">0</strong>
+        </div>
+
+    </div>
+
 </section>
 
 <section class="main-content section reveal">
